@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-label="COVID-19 Multi-Dataset Exploratory Data Analysis">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D1A"/><stop offset="100%" stop-color="#131B32"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="878" height="146" rx="14" fill="url(#bg)" stroke="#24365E" stroke-width="1.5"/>
+  <text x="36" y="40" class="mono" font-size="11" font-weight="700" fill="#7DD3FC">DATA SCIENCE // EXPLORATORY ANALYSIS</text>
+  <text x="36" y="80" class="sans" font-size="30" font-weight="800" fill="#F8FAFC">COVID-19 Multi-Dataset EDA</text>
+  <text x="36" y="108" class="sans" font-size="14" fill="#94A3B8">Data Cleaning, Transformation &amp; Global Trend Visualizations across 6 Pandemic Datasets</text>
+  <rect x="680" y="38" width="164" height="68" rx="10" fill="#060A13" stroke="#24365E"/>
+  <text x="762" y="66" text-anchor="middle" class="mono" font-size="18" font-weight="800" fill="#A5B4FC">6 DATASETS</text>
+  <text x="762" y="88" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">PANDAS · MATPLOTLIB</text>
+</svg>
